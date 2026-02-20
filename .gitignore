@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+
+backend/chroma_langchain_db/
+*.csv
+*.sqlite3
+
+.DS_Store
+.env
